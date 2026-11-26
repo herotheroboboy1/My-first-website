@@ -1,0 +1,6 @@
+{
+  "name": "The Golden Food - Superhero Theme Café",
+  "description": "Premium Marvel-inspired superhero theme café in Agra, Uttar Pradesh. Legendary burgers, pizzas, shakes, superhero combos, and seamless online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
